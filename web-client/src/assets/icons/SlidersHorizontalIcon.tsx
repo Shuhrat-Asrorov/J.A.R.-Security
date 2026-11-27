@@ -1,14 +1,7 @@
 import * as React from "react";
 
-const SlidersHorizontalIcon: React.FC<React.SVGProps<SVGSVGElement>> = (
-  props,
-) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 32 32"
-    {...props}
-  >
+const SlidersHorizontalIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 32 32" {...props}>
     <path
       stroke="currentColor"
       strokeLinecap="round"

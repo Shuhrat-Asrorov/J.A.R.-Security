@@ -1,0 +1,41 @@
+@use "../../styles/functions" as *;
+@use "../../styles/variables" as *;
+
+.text {
+}
+
+.xl {
+  font-size: rem(36px);
+  line-height: 1.2;
+}
+
+.lg {
+  font-size: rem(24px);
+  line-height: 1.2;
+}
+
+.md {
+  font-size: rem(16px);
+  line-height: 1.5;
+}
+
+.sm {
+  font-size: rem(12px);
+  line-height: 1.4;
+}
+
+.primary {
+  font-family: "Montserrat", sans-serif;
+}
+
+.secondary {
+  font-family: "Lora", serif;
+}
+
+.normal {
+  font-weight: 400;
+}
+
+.bold {
+  font-weight: 800;
+}

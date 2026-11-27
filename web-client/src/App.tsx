@@ -1,14 +1,18 @@
-import Text from "./components/Text";
 import styles from "./App.module.scss";
 import { useTranslation } from "react-i18next";
+import Button from "./components/Button";
+import Text from "./components/Text";
 
 const App = () => {
   const { t } = useTranslation();
   return (
     <>
-      <Text as="h1" fontFamily="Montserrat">
-        {t("hero.eyebrow")}
-      </Text>
+      <h1>
+        <Text fontFamily="primary" size="xl">
+          {t("hero.eyebrow")}
+        </Text>
+      </h1>
+      <div></div>
     </>
   );
 };

@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const HiWatchLogoIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 181 53"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 181 53" {...props}>
     <path
       fill="red"
       d="M3.223 43V11.504h6.359V23.9h12.461V11.504h6.36V43h-6.36V29.229H9.582V43zm31.732-25.91v-5.586h6.037v5.586zm0 25.91V20.184h6.037V43z"

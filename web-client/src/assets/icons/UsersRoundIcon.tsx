@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const UsersRoundIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 33 33"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 33 33" {...props}>
     <path
       stroke="currentColor"
       strokeLinecap="round"

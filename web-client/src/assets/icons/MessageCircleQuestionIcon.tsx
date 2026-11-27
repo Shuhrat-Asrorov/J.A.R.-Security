@@ -1,14 +1,7 @@
 import * as React from "react";
 
-const MessageCircleQuestionIcon: React.FC<React.SVGProps<SVGSVGElement>> = (
-  props,
-) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 48 48"
-    {...props}
-  >
+const MessageCircleQuestionIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 48 48" {...props}>
     <path
       fill="currentColor"
       d="M21.313 30.785h4.736v4.736h-4.736zM17.83 14.28a8.24 8.24 0 0 0-2.439 5.849h4.736c0-.948.38-1.848 1.042-2.51 1.35-1.35 3.67-1.35 5.02 0a3.55 3.55 0 0 1-2.51 6.062 2.375 2.375 0 0 0-2.367 2.368v2.368h4.736v-.332a8 8 0 0 0 3.48-2.084 8.24 8.24 0 0 0 2.44-5.849 8.15 8.15 0 0 0-2.44-5.849c-3.125-3.126-8.595-3.126-11.721 0z"

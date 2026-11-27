@@ -3,9 +3,9 @@ import type { ReactNode } from "react";
 import styles from "./Text.module.scss";
 
 interface IText {
-  as?: "h1" | "h2" | "p" | "nav";
+  as?: "h1" | "h2" | "p" | "nav" | "span";
   size?: "xl" | "lg" | "md" | "sm";
-  fontFamily?: "Montserrat" | "Lora";
+  fontFamily?: "primary" | "secondary";
   weight?: "normal" | "bold";
   className?: string;
   children: ReactNode;
@@ -14,21 +14,13 @@ interface IText {
 const Text = ({
   as: Tag = "p",
   size = "md",
-  fontFamily = "Lora",
+  fontFamily = "secondary",
   weight = "normal",
   className = "",
   children,
 }: IText) => {
   return (
-    <Tag
-      className={clsx(
-        styles.text,
-        styles[size],
-        styles[fontFamily],
-        styles[weight],
-        className,
-      )}
-    >
+    <Tag className={clsx(styles.text, styles[size], styles[fontFamily], styles[weight], className)}>
       {children}
     </Tag>
   );

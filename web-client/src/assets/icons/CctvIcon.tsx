@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const CctvIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 39 34"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 39 34" {...props}>
     <path
       stroke="currentColor"
       strokeLinecap="round"

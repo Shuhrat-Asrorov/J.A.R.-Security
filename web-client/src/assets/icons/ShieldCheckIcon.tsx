@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const ShieldCheckIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 38 45"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 38 45" {...props}>
     <path
       fill="currentColor"
       d="M33.89 9.216 18.64 3.371 3.388 9.216v11.892c0 8.631 6.341 15.615 15.25 19.842 8.912-4.227 15.25-11.21 15.25-19.842zm3.388 11.892c0 10.622-8 18.647-17.915 23.119a1.77 1.77 0 0 1-1.448 0C8.001 39.757 0 31.73 0 21.108V8.118c0-.666.42-1.26 1.065-1.508L18.01.115a1.78 1.78 0 0 1 1.258 0L36.213 6.61c.314.12.584.329.773.597.19.269.292.586.292.91z"

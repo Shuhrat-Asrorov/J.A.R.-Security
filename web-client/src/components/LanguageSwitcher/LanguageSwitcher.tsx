@@ -11,22 +11,13 @@ const LanguageSwitcher = ({ className }: ILanguageSwitcher) => {
   const { t, i18n } = useTranslation();
   return (
     <div className={clsx(className)}>
-      <Button
-        className={styles.button}
-        onClick={() => i18n.changeLanguage("ru")}
-      >
+      <Button className={styles.button} onClick={() => i18n.changeLanguage("ru")}>
         {t("navigation.languages.ru")}
       </Button>
-      <Button
-        className={styles.button}
-        onClick={() => i18n.changeLanguage("uz")}
-      >
+      <Button className={styles.button} onClick={() => i18n.changeLanguage("uz")}>
         {t("navigation.languages.uz")}
       </Button>
-      <Button
-        className={styles.button}
-        onClick={() => i18n.changeLanguage("en")}
-      >
+      <Button className={styles.button} onClick={() => i18n.changeLanguage("en")}>
         {t("navigation.languages.en")}
       </Button>
     </div>

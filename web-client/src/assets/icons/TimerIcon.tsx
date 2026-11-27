@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const TimerIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 30 36"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 30 36" {...props}>
     <path
       fill="currentColor"
       d="M27.273 20.455a12.272 12.272 0 1 0-24.545 0 12.272 12.272 0 0 0 24.545 0m2.727 0a15 15 0 1 1-30 0 15 15 0 0 1 30 0"

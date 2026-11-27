@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const PhoneCallIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 36 35"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 36 35" {...props}>
     <path
       fill="currentColor"
       d="M26.24 16.024a6.945 6.945 0 0 0-6.95-6.95 1.226 1.226 0 1 1 0-2.452 9.4 9.4 0 0 1 9.402 9.402 1.226 1.226 0 1 1-2.452 0"

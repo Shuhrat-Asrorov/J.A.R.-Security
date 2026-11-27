@@ -1,12 +1,7 @@
 import * as React from "react";
 
 const MapPinnedIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
-  <svg
-    xmlns="http://www.w3.org/2000/svg"
-    fill="none"
-    viewBox="0 0 24 24"
-    {...props}
-  >
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" {...props}>
     <path
       fill="currentColor"
       d="m12 18 1.2-2.4V9.43c2.065-.537 3.6-2.4 3.6-4.63C16.8 2.153 14.647 0 12 0a4.805 4.805 0 0 0-4.8 4.8c0 2.23 1.535 4.093 3.6 4.63v6.17zM9.6 4.8c0-1.323 1.076-2.4 2.4-2.4s2.4 1.077 2.4 2.4c0 1.324-1.076 2.4-2.4 2.4a2.4 2.4 0 0 1-2.4-2.4"
