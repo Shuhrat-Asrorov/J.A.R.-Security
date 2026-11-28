@@ -1,19 +1,28 @@
 .button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(12px);
   width: 100%;
-  max-width: 300px;
-  padding: 16px 24px;
-  color: $white;
+  max-width: rem(300px);
+  padding: rem(16px) rem(24px);
+  border-radius: rem(50px);
+  text-wrap: nowrap;
 }
 
 .primary {
   background-color: $orange;
-  border: 2px $orange solid;
+  box-shadow: 0 0 rem(12px) $orange;
+  color: $white;
 }
 
-// .primary {
-//   background: rgba(255, 255, 255, 0.15);
-//   border: 1px solid rgba(255, 255, 255, 0.25);
-//   border-radius: 12px;
+.secondary {
+  border: 1px solid $white;
+  background-color: transparent;
+  color: $white;
+}
 
-//   backdrop-filter: blur(10px);
-// }
+.white {
+  background-color: $white;
+  color: $black;
+}

@@ -20,18 +20,18 @@ $gradient-background: linear-gradient(
 
 @mixin glass-effect {
   background: rgba(255, 255, 255, 0.05);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(rem(12px));
+  -webkit-backdrop-filter: blur(rem(12px));
 
   position: relative;
-  border: 1px solid transparent;
+  border: rem(1px) solid transparent;
 
   &::before {
     content: "";
     position: absolute;
     inset: 0;
     border-radius: inherit;
-    padding: 1px;
+    padding: rem(1px);
 
     background: linear-gradient(
       135deg,

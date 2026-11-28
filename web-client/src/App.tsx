@@ -12,7 +12,6 @@ const App = () => {
           {t("hero.eyebrow")}
         </Text>
       </h1>
-      <div></div>
     </div>
   );
 };
