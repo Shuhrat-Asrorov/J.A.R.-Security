@@ -1,4 +1,7 @@
 .text {
+  user-select: none;
+  -webkit-user-select: none;
+  caret-color: transparent;
 }
 
 .xl {

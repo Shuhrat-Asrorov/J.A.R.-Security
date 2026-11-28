@@ -26,3 +26,11 @@
   background-color: $white;
   color: $black;
 }
+
+.text {
+  background-color: transparent;
+  max-width: rem(32px);
+  padding: rem(8px);
+  border-radius: 0;
+  color: $white;
+}

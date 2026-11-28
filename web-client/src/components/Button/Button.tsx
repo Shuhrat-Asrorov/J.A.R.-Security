@@ -4,7 +4,7 @@ import styles from "./Button.module.scss";
 
 interface IButton {
   type?: "button" | "submit" | "reset";
-  variantType?: "primary" | "secondary" | "white";
+  variantType?: "primary" | "secondary" | "white" | "text";
   className?: string;
   children?: ReactNode;
   onClick?(): void;
