@@ -1,0 +1,17 @@
+.borderIcon {
+  display: flex;
+  justify-content: center;
+  max-width: 36px;
+  aspect-ratio: 1 / 1;
+  padding: rem(6px);
+  border: rem(2px) solid $orange;
+  color: $white;
+}
+
+.square {
+  border-radius: rem(8px);
+}
+
+.circle {
+  border-radius: 50%;
+}
