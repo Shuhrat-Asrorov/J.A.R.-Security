@@ -1,0 +1,21 @@
+.card {
+  max-width: rem(750px);
+  color: $white;
+}
+
+.big {
+  border-radius: rem(30px);
+  border: rem(2px) solid $orange;
+  @include glass-glow-effect;
+}
+
+.small {
+  border-radius: rem(25px);
+  border: rem(2px) solid $orange;
+  @include glass-glow-effect;
+}
+
+.glass {
+  border-radius: rem(10px);
+  @include glass-effect;
+}

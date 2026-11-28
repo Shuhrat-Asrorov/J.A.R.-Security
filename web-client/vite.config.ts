@@ -12,12 +12,16 @@ export default defineConfig({
   css: {
     preprocessorOptions: {
       scss: {
-        additionalData: (content, filename) => {
-          if (filename.endsWith("/styles/variables.scss")) {
-            return content;
+        additionalData: (source, filename) => {
+          if (filename.endsWith("functions.scss") || filename.endsWith("variables.scss")) {
+            return source;
           }
 
-          return '@use "@/styles/variables" as *;\n' + content;
+          return `
+            @use "@/styles/functions" as *;
+            @use "@/styles/variables" as *;
+            ${source}
+          `;
         },
       },
     },
