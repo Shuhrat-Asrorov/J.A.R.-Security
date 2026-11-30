@@ -3,6 +3,8 @@ import react from "@vitejs/plugin-react";
 import { fileURLToPath } from "node:url";
 
 export default defineConfig({
+  base: "/J.A.R.-Security/",
+
   plugins: [react()],
   resolve: {
     alias: {
