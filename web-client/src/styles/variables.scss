@@ -1,0 +1,60 @@
+$orange: #f14f00;
+$black: #000;
+$white: #fff;
+$background-dark: #040d16;
+
+$gradient-hero: linear-gradient(
+  90deg,
+  rgba(4, 13, 22, 0) 0%,
+  #172331 35%,
+  #172331 67%,
+  rgba(4, 13, 22, 0) 100%
+);
+
+$gradient-background: linear-gradient(#040d16 0%, rgba(51, 62, 74, 0.7) 50%, #040d16 100%);
+
+@mixin glass-effect {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  position: relative;
+  border: 1px solid transparent;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.3),
+      rgba(255, 255, 255, 0.05) 35%,
+      rgba(255, 255, 255, 0.12) 65%,
+      rgba(255, 255, 255, 0.25)
+    );
+
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+
+    mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+
+    pointer-events: none;
+  }
+}
+
+@mixin glass-glow-effect {
+  background-color: rgba(36, 30, 27, 0.1);
+  backdrop-filter: blur(54.47px);
+  -webkit-backdrop-filter: blur(54.47px);
+  box-shadow:
+    inset 27.23px -27.23px 27.23px 0px rgba(27, 23, 20, 0.1),
+    inset -27.23px 27.23px 27.23px 0px rgba(255, 255, 255, 0.1);
+}

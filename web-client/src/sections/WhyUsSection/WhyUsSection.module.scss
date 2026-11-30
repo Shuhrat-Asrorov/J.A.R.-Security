@@ -1,0 +1,36 @@
+.whyUsSection {
+  position: relative;
+}
+
+.whyUs {
+  display: flex;
+  gap: rem(80px);
+  align-items: center;
+}
+
+.whyUsText {
+  flex: 0 1 50%;
+  display: flex;
+  flex-direction: column;
+  gap: rem(24px);
+}
+
+.whyUsBenefits {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: rem(40px) rem(60px);
+}
+
+.whyUsBenefitItem {
+  display: flex;
+  align-items: center;
+  gap: rem(16px);
+}
+
+.whyUsIcon {
+  width: rem(32px);
+  height: rem(32px);
+  flex-shrink: 0;
+  color: $white; // Или ваш цвет иконок
+}

@@ -1,0 +1,45 @@
+.aboutSection {
+  position: relative;
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  gap: rem(70px);
+}
+
+.aboutImg {
+  flex: 0 1 rem(620px);
+}
+
+.aboutImgItem {
+  display: block;
+  max-width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.aboutContent {
+  flex: 1 1 rem(320px);
+}
+
+.aboutText {
+  display: flex;
+  flex-direction: column;
+  gap: rem(8px);
+  margin: 0 0 rem(28px) 0;
+}
+
+.aboutAdvantages {
+  display: flex;
+  gap: rem(24px);
+}
+
+.aboutAdvantagesItem {
+  display: flex;
+  gap: rem(16px);
+}
+
+.aboutAdvantagesIcon {
+  width: rem(24px);
+}

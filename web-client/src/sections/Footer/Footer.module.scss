@@ -1,0 +1,67 @@
+.footer {
+  position: relative;
+  padding: rem(20px) 0;
+}
+
+.footerInner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(200px);
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
+}
+
+.logoWrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.logo {
+  width: rem(300px);
+  object-fit: contain;
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: rem(12px);
+  width: 100%;
+  max-width: rem(1100px);
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: rem(12px);
+  color: $white;
+  text-decoration: none;
+}
+
+.icon {
+  width: rem(24px);
+  height: rem(24px);
+  flex-shrink: 0;
+  color: $white;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: rem(24px);
+}
+
+.socialLink {
+  display: block;
+  border-radius: 50%;
+}
+
+.socialIcon {
+  width: rem(60px);
+  height: rem(60px);
+  object-fit: contain;
+}

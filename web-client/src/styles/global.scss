@@ -1,0 +1,25 @@
+body {
+  background-color: $background-dark;
+  color: $white;
+}
+
+.container {
+  width: 100%;
+  max-width: rem(1300px);
+  margin: 0 auto;
+  padding: rem(20px);
+}
+
+.background {
+  position: absolute;
+  width: 100vw;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: $gradient-background;
+  z-index: -1;
+}
+
+.section {
+  padding: rem(40px) 0;
+}
