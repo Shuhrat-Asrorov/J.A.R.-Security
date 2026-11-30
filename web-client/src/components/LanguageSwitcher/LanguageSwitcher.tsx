@@ -1,8 +1,8 @@
 import clsx from "clsx";
 import { useTranslation } from "react-i18next";
-import Button from "../Button";
+import Button from "@/components/Button";
 import styles from "./LanguageSwitcher.module.scss";
-import Text from "../Text";
+import Text from "@/components/Text";
 
 interface ILanguageSwitcher {
   className?: string;

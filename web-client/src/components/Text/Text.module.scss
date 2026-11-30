@@ -2,6 +2,17 @@
   user-select: none;
   -webkit-user-select: none;
   caret-color: transparent;
+  display: flex;
+  gap: rem(12px);
+}
+
+.stick::before {
+  content: "";
+  width: rem(20px);
+  height: rem(2px);
+  margin: auto 0;
+  background: $orange;
+  vertical-align: middle;
 }
 
 .xl {

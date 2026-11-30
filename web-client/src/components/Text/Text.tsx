@@ -7,6 +7,7 @@ interface IText {
   size?: "xl" | "lg" | "md" | "sm";
   fontFamily?: "primary" | "secondary";
   weight?: "normal" | "bold";
+  stick?: boolean;
   className?: string;
   children: ReactNode;
 }
@@ -16,11 +17,21 @@ const Text = ({
   size = "md",
   fontFamily = "secondary",
   weight = "normal",
+  stick = false,
   className = "",
   children,
 }: IText) => {
   return (
-    <Tag className={clsx(styles.text, styles[size], styles[fontFamily], styles[weight], className)}>
+    <Tag
+      className={clsx(
+        styles.text,
+        styles[size],
+        styles[fontFamily],
+        styles[weight],
+        stick && styles.stick,
+        className,
+      )}
+    >
       {children}
     </Tag>
   );

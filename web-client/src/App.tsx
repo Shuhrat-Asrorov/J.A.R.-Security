@@ -1,18 +1,26 @@
 import styles from "./App.module.scss";
 import clsx from "clsx";
 import { useTranslation } from "react-i18next";
-import Text from "./components/Text";
+import AboutUsSection from "@/sections/AboutUsSection";
+import PartnersSection from "./sections/PartnersSection";
+import ServicesSection from "./sections/ServicesSection";
+import WhyUsSection from "./sections/WhyUsSection";
+import CooperationSection from "./sections/CooperationSection";
+import Contact from "./sections/Contact";
+import Footer from "./sections/Footer";
 
 const App = () => {
   const { t } = useTranslation();
   return (
-    <div className={styles.app}>
-      <h1>
-        <Text fontFamily="primary" size="xl">
-          {t("hero.eyebrow")}
-        </Text>
-      </h1>
-    </div>
+    <>
+      <AboutUsSection />
+      <PartnersSection />
+      <ServicesSection />
+      <WhyUsSection />
+      <CooperationSection />
+      <Contact />
+      <Footer />
+    </>
   );
 };
 

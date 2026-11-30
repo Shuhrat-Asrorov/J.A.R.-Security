@@ -1,0 +1,76 @@
+.contactSection {
+  position: relative;
+  background: linear-gradient(90deg, #582b0d 0%, #662f10 50%, #3e1c06 100%);
+}
+
+.contactBlock {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.contactInfo {
+  display: flex;
+  align-items: center;
+  gap: rem(24px);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: rem(76px);
+  height: rem(76px);
+  border-radius: 50%;
+  background-color: $orange;
+  flex-shrink: 0;
+}
+
+.questionIcon {
+  width: rem(36px);
+  height: rem(36px);
+  color: $white;
+}
+
+.textWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: rem(8px);
+}
+
+.description {
+  max-width: rem(600px);
+}
+
+.contactActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: rem(16px);
+  flex-shrink: 0;
+}
+
+.arrowIcon {
+  width: rem(24px);
+  height: rem(24px);
+}
+
+.contactButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.phoneLink {
+  display: flex;
+  align-items: center;
+  gap: rem(10px);
+  text-decoration: none;
+  color: $white;
+}
+
+.phoneIcon {
+  width: rem(24px);
+  height: rem(24px);
+  color: $white;
+}

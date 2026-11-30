@@ -1,0 +1,63 @@
+.partnersSection {
+  position: relative;
+}
+
+.partners {
+  display: flex;
+  flex-direction: column;
+  gap: rem(55px);
+}
+
+.partnersText {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
+
+  max-width: rem(900px);
+}
+
+.partnersList {
+  display: flex;
+  gap: rem(55px);
+}
+
+.partnersCard {
+  flex: 1;
+  max-width: none;
+  padding: rem(24px);
+}
+
+.partnersCardContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.partnersCardText {
+  display: flex;
+  flex-direction: column;
+  gap: rem(12px);
+  min-width: 0;
+}
+
+.partnersCardLogo {
+  display: block;
+  height: rem(55px);
+  object-fit: contain;
+}
+
+.partnersCardAdvantages {
+  display: flex;
+  flex-direction: column;
+  gap: rem(4px);
+}
+
+.partnersCardImage {
+  display: block;
+  flex: 0 1 rem(280px);
+  width: 100%;
+  max-width: rem(280px);
+  object-fit: contain;
+  object-position: center;
+}

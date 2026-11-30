@@ -1,0 +1,37 @@
+.cooperationSection {
+  position: relative;
+}
+
+.cooperationHeader {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
+  margin-bottom: rem(40px);
+}
+
+.cooperationDescription {
+  max-width: rem(600px);
+}
+
+.cooperationList {
+  display: flex;
+  gap: rem(20px);
+  align-items: stretch;
+}
+
+.cooperationCard {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: rem(16px);
+  min-height: rem(80px);
+  min-width: 0;
+}
+
+.cooperationLogo {
+  display: block;
+  max-width: 100%;
+  max-height: rem(40px);
+  object-fit: contain;
+}
