@@ -17,15 +17,17 @@ const PartnersSection = () => {
       <div className={clsx("container")}>
         <div className={styles.partners}>
           <div className={styles.partnersText}>
-            <Text stick fontFamily="primary" size="lg">
+            <Text stick fontFamily="primary" size="p-24">
               {t("partners.eyebrow")}
             </Text>
 
-            <Text fontFamily="primary" size="xl">
+            <Text fontFamily="primary" weight="bold" size="p-36" as="h2">
               {t("partners.title")}
             </Text>
 
-            <Text size="lg">{t("partners.description")}</Text>
+            <Text size="p-24" as="h3">
+              {t("partners.description")}
+            </Text>
           </div>
 
           <div className={styles.partnersList}>

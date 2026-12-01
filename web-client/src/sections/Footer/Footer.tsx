@@ -81,7 +81,7 @@ const Footer = () => {
                   className={styles.contactItem}
                 >
                   <Icon className={styles.icon} />
-                  <Text size="lg">{text}</Text>
+                  <Text size="p-24">{text}</Text>
                 </a>
               ))}
             </div>

@@ -26,11 +26,11 @@ const Contact = () => {
             </div>
 
             <div className={styles.textWrapper}>
-              <Text fontFamily="primary" size="xl" weight="bold">
+              <Text fontFamily="primary" size="p-36" weight="bold">
                 {t("contact.title")}
               </Text>
 
-              <Text size="lg" className={styles.description}>
+              <Text size="p-24" className={styles.description}>
                 {t("contact.description")}
               </Text>
             </div>
@@ -42,13 +42,13 @@ const Contact = () => {
               className={styles.contactButton}
               onClick={() => (window.location.href = mailLink)}
             >
-              <Text size="lg">{t("contact.writeToUs")}</Text>
+              <Text size="p-24">{t("contact.writeToUs")}</Text>
               <Arrow className={styles.arrowIcon} />
             </Button>
 
             <a href={phoneLink} className={styles.phoneLink}>
               <PhoneIcon className={styles.phoneIcon} />
-              <Text size="lg">{PHONE_NUMBER}</Text>
+              <Text size="p-24">{PHONE_NUMBER}</Text>
             </a>
           </div>
         </div>

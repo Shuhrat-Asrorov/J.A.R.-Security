@@ -44,13 +44,13 @@ const WhyUsSection = () => {
       <div className={clsx("container")}>
         <div className={styles.whyUs}>
           <div className={styles.whyUsText}>
-            <Text stick fontFamily="primary" size="lg">
+            <Text stick fontFamily="primary" size="p-24">
               {t("whyUs.eyebrow")}
             </Text>
-            <Text fontFamily="primary" size="xl" weight="bold">
+            <Text fontFamily="primary" size="p-36" weight="bold">
               {t("whyUs.title")}
             </Text>
-            <Text size="lg">{t("whyUs.description")}</Text>
+            <Text size="p-24">{t("whyUs.description")}</Text>
           </div>
 
           <div className={styles.whyUsBenefits}>

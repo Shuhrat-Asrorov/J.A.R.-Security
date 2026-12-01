@@ -1,0 +1,72 @@
+.homeSection {
+  position: relative;
+  background-image: url("@/assets/image/hero-security.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.homeBackground {
+  position: absolute;
+  inset: 0;
+  background: $gradient-hero;
+  z-index: 0;
+}
+
+.homeContent {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100dvh;
+}
+
+.homeText {
+  max-width: rem(480px);
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
+  margin: rem(180px) 0 0;
+}
+
+.homeButtons {
+  display: flex;
+  align-items: center;
+  gap: rem(24px);
+}
+
+.homeBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(16px);
+}
+
+.buttonIcon {
+  width: rem(24px);
+}
+
+.homeAdvantages {
+  display: flex;
+  justify-content: space-between;
+}
+
+.advantagesItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: rem(12px) rem(36px);
+  gap: rem(12px);
+}
+
+.advantagesItem:not(:last-child) {
+  border-right: rem(2px) #fff solid;
+}
+
+.advantagesIcon {
+  width: rem(50px);
+  height: rem(50px);
+}
+
+.advantagesText {
+}
