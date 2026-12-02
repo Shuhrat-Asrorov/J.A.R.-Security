@@ -48,19 +48,21 @@
 
 .homeAdvantages {
   display: flex;
-  justify-content: space-between;
+  width: 100%;
 }
 
 .advantagesItem {
+  flex: 1;
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  margin: rem(12px) rem(36px);
   gap: rem(12px);
+  padding: rem(12px) rem(24px);
+  border-right: rem(2px) rgba(255, 255, 255, 0.5) solid;
 }
 
-.advantagesItem:not(:last-child) {
-  border-right: rem(2px) #fff solid;
+.advantagesItem:last-child {
+  border-right: none;
 }
 
 .advantagesIcon {
@@ -69,4 +71,5 @@
 }
 
 .advantagesText {
+  max-width: 150px;
 }
