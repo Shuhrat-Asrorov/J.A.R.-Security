@@ -1,0 +1,10 @@
+.navLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.icon {
+  transform: rotate(180deg);
+  max-width: rem(32px);
+}

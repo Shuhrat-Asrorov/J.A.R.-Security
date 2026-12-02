@@ -6,10 +6,12 @@ import CooperationSection from "./sections/CooperationSection";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
 import HomeSection from "./sections/HomeSection";
+import Header from "./sections/Header";
 
 const App = () => {
   return (
     <>
+      <Header />
       <HomeSection />
       <AboutUsSection />
       <PartnersSection />
