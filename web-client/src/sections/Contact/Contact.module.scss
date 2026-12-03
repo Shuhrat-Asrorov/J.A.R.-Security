@@ -45,20 +45,20 @@
 .contactActions {
   display: flex;
   flex-direction: column;
-  align-items: flex-end;
+  align-items: center;
   gap: rem(16px);
   flex-shrink: 0;
-}
-
-.arrowIcon {
-  width: rem(24px);
-  height: rem(24px);
 }
 
 .contactButton {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.arrowIcon {
+  width: rem(24px);
+  height: rem(24px);
 }
 
 .phoneLink {
@@ -73,4 +73,33 @@
   width: rem(24px);
   height: rem(24px);
   color: $white;
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .contactInfo {
+    gap: rem(16px);
+  }
+
+  .iconWrapper {
+    width: rem(60px);
+    height: rem(60px);
+  }
+
+  .questionIcon {
+    width: rem(32px);
+    height: rem(32px);
+  }
+
+  .description {
+    max-width: rem(480px);
+  }
+
+  .contactActions {
+    gap: rem(12px);
+  }
+
+  .arrowIcon {
+    width: rem(16px);
+    height: rem(16px);
+  }
 }

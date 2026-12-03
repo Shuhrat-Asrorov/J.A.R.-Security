@@ -25,3 +25,12 @@ body {
 .section {
   padding: rem(40px) 0;
 }
+
+@media (max-width: rem($screen-laptop)) {
+  .container {
+    max-width: rem(930px);
+  }
+  .section {
+    padding: rem(20px) 0;
+  }
+}

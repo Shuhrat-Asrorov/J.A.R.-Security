@@ -1,19 +1,12 @@
 .footer {
   position: relative;
-  padding: rem(20px) 0;
 }
 
 .footerInner {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: rem(200px);
-}
-
-.footerLinks {
-  display: flex;
-  flex-direction: column;
-  gap: rem(20px);
+  gap: rem(180px);
 }
 
 .logoWrapper {
@@ -22,8 +15,14 @@
 }
 
 .logo {
-  width: rem(300px);
+  width: rem(280px);
   object-fit: contain;
+}
+
+.footerLinks {
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
 }
 
 .contacts {
@@ -64,4 +63,26 @@
   width: rem(60px);
   height: rem(60px);
   object-fit: contain;
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .footerInner {
+    gap: rem(100px);
+  }
+  .footerLinks {
+    display: flex;
+    flex-direction: column;
+    gap: rem(20px);
+  }
+
+  .logo {
+    width: rem(200px);
+    object-fit: contain;
+  }
+
+  .socialIcon {
+    width: rem(40px);
+    height: rem(40px);
+    object-fit: contain;
+  }
 }

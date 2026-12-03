@@ -17,7 +17,7 @@
   justify-content: space-between;
   align-items: center;
   max-width: rem(1300px);
-  padding: 0 0 rem(10px);
+  padding: 0 rem(20px) rem(10px);
 }
 
 .logoLink {
@@ -35,4 +35,20 @@
   align-items: center;
   gap: rem(40px);
   max-width: rem(800px);
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .headerContent {
+    max-width: rem(930px);
+  }
+
+  .logoLink {
+    max-width: rem(120px);
+    padding: rem(10px);
+  }
+
+  .navigation {
+    gap: rem(20px);
+    max-width: rem(800px);
+  }
 }

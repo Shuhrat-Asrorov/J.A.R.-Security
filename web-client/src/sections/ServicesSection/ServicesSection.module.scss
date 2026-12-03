@@ -6,12 +6,12 @@
   display: flex;
   flex-direction: column;
   gap: rem(20px);
-  margin-bottom: rem(50px);
+  margin: 0 0 rem(48px) 0;
 }
 
 .servicesList {
   display: flex;
-  gap: rem(20px);
+  gap: rem(24px);
 }
 
 .serviceCard {
@@ -20,7 +20,6 @@
   flex-direction: column;
   gap: rem(24px);
   padding: rem(18px);
-  min-width: 0;
 }
 
 .iconCard {
@@ -44,4 +43,29 @@
   display: flex;
   flex-direction: column;
   gap: rem(4px);
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .servicesHeader {
+    gap: rem(12px);
+    max-width: rem(200px);
+    margin: 0 0 rem(32px) 0;
+  }
+
+  .servicesList {
+    display: flex;
+    gap: rem(16px);
+  }
+
+  .serviceCard {
+    gap: rem(12px);
+    padding: rem(12px);
+  }
+
+  .iconCard {
+    width: rem(32px);
+    height: rem(32px);
+    padding: rem(6px);
+    flex-shrink: 0;
+  }
 }

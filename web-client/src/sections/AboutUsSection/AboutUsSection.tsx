@@ -56,7 +56,7 @@ const AboutUsSection = () => {
             <div className={styles.aboutAdvantages}>
               {advantagesData.map(({ id, Icon }) => (
                 <div key={id} className={styles.aboutAdvantagesItem}>
-                  <BorderIcon>
+                  <BorderIcon className={styles.aboutAdvantagesIconBorder}>
                     <Icon className={styles.aboutAdvantagesIcon} />
                   </BorderIcon>
                   <Text size="p-14">{t(`about.benefits.${id}`)}</Text>
