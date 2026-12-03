@@ -13,7 +13,7 @@ const PartnersSection = () => {
   const { t } = useTranslation();
 
   return (
-    <section className={clsx(styles.partnersSection, "section")}>
+    <section className={clsx(styles.partnersSection, "section")} id="partners">
       <div className={clsx("container")}>
         <div className={styles.partners}>
           <div className={styles.partnersText}>

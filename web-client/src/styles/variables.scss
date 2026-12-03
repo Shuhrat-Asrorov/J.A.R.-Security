@@ -5,8 +5,12 @@ $background-dark: #040d16;
 
 $screen-desktop: 1440px;
 $screen-laptop: 1150px;
-$screen-tabler: 800px;
+$screen-tablet: 780px;
 $screen-mobile: 500px;
+
+$header-desktop-height: 60px;
+$header-laptop-height: 40px;
+$header-mobile-height: 20px;
 
 $gradient-hero:
   linear-gradient(

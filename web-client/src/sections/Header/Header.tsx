@@ -10,7 +10,7 @@ const NAVIGATION_LINKS = [
   { id: "about", link: "#about" },
   { id: "partners", link: "#partners" },
   { id: "services", link: "#services" },
-  { id: "whyUs", link: "#why-us" },
+  { id: "whyUs", link: "#whyUs" },
   { id: "portfolio", link: "#portfolio" },
 ] as const;
 

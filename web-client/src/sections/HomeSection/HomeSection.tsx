@@ -31,7 +31,7 @@ const HomeSection = () => {
     },
   ];
   return (
-    <section className={styles.homeSection}>
+    <section className={styles.homeSection} id="home">
       <span className={styles.homeBackground} />
       <div className={clsx(styles.homeContent, "container")}>
         <div className={styles.homeText}>

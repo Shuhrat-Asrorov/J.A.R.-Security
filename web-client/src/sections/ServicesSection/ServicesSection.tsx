@@ -36,7 +36,7 @@ const ServicesSection = () => {
   ];
 
   return (
-    <section className={clsx(styles.servicesSection, "section")}>
+    <section className={clsx(styles.servicesSection, "section")} id="services">
       <span className={clsx("background")} />
       <div className={clsx("container")}>
         <div className={styles.servicesHeader}>

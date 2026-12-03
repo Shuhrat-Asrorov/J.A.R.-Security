@@ -40,7 +40,7 @@ const WhyUsSection = () => {
   ];
 
   return (
-    <section className={clsx(styles.whyUsSection, "section")}>
+    <section className={clsx(styles.whyUsSection, "section")} id="whyUs">
       <div className={clsx("container")}>
         <div className={styles.whyUs}>
           <div className={styles.whyUsText}>
