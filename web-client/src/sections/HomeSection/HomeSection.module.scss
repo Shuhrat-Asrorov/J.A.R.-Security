@@ -1,0 +1,104 @@
+.homeSection {
+  position: relative;
+  background-image: url("@/assets/image/hero-security.jpg");
+  background-size: cover;
+  background-position: 80% center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.homeBackground {
+  position: absolute;
+  inset: 0;
+  background: $gradient-hero;
+  z-index: 0;
+}
+
+.homeContent {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100dvh;
+}
+
+.homeText {
+  max-width: rem(480px);
+  display: flex;
+  flex-direction: column;
+  gap: rem(20px);
+  margin: rem(180px) 0 0;
+}
+
+.homeButtons {
+  display: flex;
+  align-items: center;
+  gap: rem(24px);
+}
+
+.homeBtn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(16px);
+}
+
+.buttonIcon {
+  width: rem(24px);
+}
+
+.homeAdvantages {
+  display: flex;
+  width: 100%;
+}
+
+.advantagesItem {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(12px);
+  padding: rem(12px) rem(24px);
+  border-right: rem(2px) rgba(255, 255, 255, 0.5) solid;
+}
+
+.advantagesItem:last-child {
+  border-right: none;
+}
+
+.advantagesIcon {
+  width: rem(50px);
+  height: rem(50px);
+}
+
+.advantagesText {
+  max-width: 150px;
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .homeText {
+    margin: rem(140px) 0 0;
+  }
+
+  .homeButtons {
+    gap: rem(18px);
+  }
+
+  .homeBtn {
+    gap: rem(16px);
+    max-width: rem(240px);
+  }
+
+  .advantagesItem {
+    gap: rem(8px);
+    padding: 0 rem(24px);
+  }
+
+  .advantagesIcon {
+    width: rem(32px);
+    height: rem(32px);
+  }
+
+  .advantagesText {
+    max-width: 150px;
+  }
+}

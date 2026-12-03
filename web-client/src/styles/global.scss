@@ -4,15 +4,17 @@ body {
 }
 
 .container {
+  position: relative;
   width: 100%;
   max-width: rem(1300px);
   margin: 0 auto;
   padding: rem(20px);
+  z-index: 1;
 }
 
 .background {
   position: absolute;
-  width: 100vw;
+  width: 100%;
   height: 100%;
   left: 0;
   top: 0;
@@ -22,4 +24,13 @@ body {
 
 .section {
   padding: rem(40px) 0;
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .container {
+    max-width: rem(930px);
+  }
+  .section {
+    padding: rem(20px) 0;
+  }
 }

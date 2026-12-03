@@ -3,13 +3,24 @@ $black: #000;
 $white: #fff;
 $background-dark: #040d16;
 
-$gradient-hero: linear-gradient(
-  90deg,
-  rgba(4, 13, 22, 0) 0%,
-  #172331 35%,
-  #172331 67%,
-  rgba(4, 13, 22, 0) 100%
-);
+$screen-desktop: 1440px;
+$screen-laptop: 1150px;
+$screen-tabler: 800px;
+$screen-mobile: 500px;
+
+$gradient-hero:
+  linear-gradient(
+    90deg,
+    rgba(4, 13, 22, 0.9) 0%,
+    rgba(23, 35, 49, 0.1) 35%,
+    rgba(4, 13, 22, 0) 100%
+  ),
+  linear-gradient(
+    rgba(56, 65, 73, 0) 0%,
+    rgba(56, 65, 73, 0) 87%,
+    rgba(23, 35, 49, 0.2) 88%,
+    rgba(25, 29, 33, 1) 100%
+  );
 
 $gradient-background: linear-gradient(#040d16 0%, rgba(51, 62, 74, 0.7) 50%, #040d16 100%);
 

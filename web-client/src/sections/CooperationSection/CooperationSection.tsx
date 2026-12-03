@@ -27,10 +27,10 @@ const CooperationSection = () => {
     <section className={clsx(styles.cooperationSection, "section")}>
       <div className={clsx("container")}>
         <div className={styles.cooperationHeader}>
-          <Text fontFamily="primary" size="xl" weight="bold">
+          <Text fontFamily="primary" size="p-36" weight="bold">
             {t("cooperation.title")}
           </Text>
-          <Text size="lg" className={styles.cooperationDescription}>
+          <Text size="p-24" className={styles.cooperationDescription}>
             {t("cooperation.description")}
           </Text>
         </div>

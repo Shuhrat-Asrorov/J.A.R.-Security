@@ -20,7 +20,7 @@
 }
 
 .aboutContent {
-  flex: 1 1 rem(320px);
+  flex: 1 1 rem(600px);
 }
 
 .aboutText {
@@ -40,6 +40,29 @@
   gap: rem(16px);
 }
 
+.aboutAdvantagesIconBorder {
+  max-width: rem(36px);
+  max-height: rem(36px);
+}
+
 .aboutAdvantagesIcon {
   width: rem(24px);
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .about {
+    gap: rem(24px);
+  }
+
+  .aboutContent {
+    flex: 1 1 rem(600px);
+  }
+
+  .aboutText {
+    margin: 0 0 rem(16px) 0;
+  }
+
+  .aboutAdvantagesItem {
+    gap: rem(8px);
+  }
 }

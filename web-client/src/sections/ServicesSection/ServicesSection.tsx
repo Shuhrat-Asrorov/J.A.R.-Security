@@ -40,10 +40,10 @@ const ServicesSection = () => {
       <span className={clsx("background")} />
       <div className={clsx("container")}>
         <div className={styles.servicesHeader}>
-          <Text stick fontFamily="primary" size="lg">
+          <Text stick fontFamily="primary" size="p-24">
             {t("services.eyebrow")}
           </Text>
-          <Text fontFamily="primary" size="xl">
+          <Text fontFamily="primary" size="p-36" weight="bold">
             {t("services.title")}
           </Text>
         </div>
@@ -59,7 +59,7 @@ const ServicesSection = () => {
                 <Text weight="bold" className={styles.serviceTitle}>
                   {t(`services.items.${id}.title`)}
                 </Text>
-                <Text size="sm" className={styles.serviceDescription}>
+                <Text size="p-14" className={styles.serviceDescription}>
                   {t(`services.items.${id}.description`)}
                 </Text>
               </div>

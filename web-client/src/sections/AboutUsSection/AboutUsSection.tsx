@@ -42,22 +42,24 @@ const AboutUsSection = () => {
 
           <div className={styles.aboutContent}>
             <div className={styles.aboutText}>
-              <Text stick fontFamily="primary" size="lg">
+              <Text stick fontFamily="primary" size="p-24">
                 {t("about.eyebrow")}
               </Text>
-              <Text fontFamily="primary" size="xl">
+              <Text fontFamily="primary" size="p-36" as="h2" weight="bold">
                 {t("about.title")}
               </Text>
-              <Text size="lg">{t("about.description")}</Text>
+              <Text size="p-24" as="h3">
+                {t("about.description")}
+              </Text>
             </div>
 
             <div className={styles.aboutAdvantages}>
               {advantagesData.map(({ id, Icon }) => (
                 <div key={id} className={styles.aboutAdvantagesItem}>
-                  <BorderIcon>
+                  <BorderIcon className={styles.aboutAdvantagesIconBorder}>
                     <Icon className={styles.aboutAdvantagesIcon} />
                   </BorderIcon>
-                  <Text size="sm">{t(`about.benefits.${id}`)}</Text>
+                  <Text size="p-14">{t(`about.benefits.${id}`)}</Text>
                 </div>
               ))}
             </div>

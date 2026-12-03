@@ -34,3 +34,9 @@
   border-radius: 0;
   color: $white;
 }
+
+@media (max-width: rem($screen-laptop)) {
+  .button {
+    padding: rem(12px) rem(16px);
+  }
+}

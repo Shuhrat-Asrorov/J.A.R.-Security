@@ -6,7 +6,7 @@
   display: flex;
   flex-direction: column;
   gap: rem(20px);
-  margin-bottom: rem(40px);
+  margin: 0 0 rem(40px) 0;
 }
 
 .cooperationDescription {
@@ -25,13 +25,29 @@
   align-items: center;
   justify-content: center;
   padding: rem(16px);
-  min-height: rem(80px);
-  min-width: 0;
 }
 
 .cooperationLogo {
   display: block;
-  max-width: 100%;
   max-height: rem(40px);
   object-fit: contain;
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .cooperationHeader {
+    gap: rem(16px);
+    margin: 0 0 rem(28px) 0;
+  }
+
+  .cooperationDescription {
+    max-width: rem(480px);
+  }
+
+  .cooperationList {
+    gap: rem(12px);
+  }
+
+  .cooperationCard {
+    padding: rem(8px);
+  }
 }

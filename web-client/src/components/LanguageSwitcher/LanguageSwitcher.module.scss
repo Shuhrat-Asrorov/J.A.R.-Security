@@ -1,5 +1,13 @@
 .languageSwitcher {
   display: flex;
-  justify-content: center;
   gap: rem(12px);
+  align-items: center;
+}
+
+.button {
+  transition: color 0.3s;
+}
+
+.active {
+  color: $orange;
 }

@@ -1,0 +1,54 @@
+.header {
+  position: fixed;
+  width: 100%;
+  background: linear-gradient(
+    rgba(21, 24, 27, 1) 0,
+    rgba(25, 29, 33, 0.8) 70%,
+    rgba(25, 29, 33, 0) 100%
+  );
+  z-index: 2;
+}
+
+.headerContent {
+  position: relative;
+  left: 50%;
+  translate: -50%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: rem(1300px);
+  padding: 0 rem(20px) rem(10px);
+}
+
+.logoLink {
+  max-width: rem(140px);
+  padding: rem(10px);
+}
+
+.logo {
+  width: 100%;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: rem(40px);
+  max-width: rem(800px);
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .headerContent {
+    max-width: rem(930px);
+  }
+
+  .logoLink {
+    max-width: rem(120px);
+    padding: rem(10px);
+  }
+
+  .navigation {
+    gap: rem(20px);
+    max-width: rem(800px);
+  }
+}

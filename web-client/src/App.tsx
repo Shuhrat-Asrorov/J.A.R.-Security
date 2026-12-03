@@ -5,12 +5,14 @@ import WhyUsSection from "./sections/WhyUsSection";
 import CooperationSection from "./sections/CooperationSection";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
-import LanguageSwitcher from "./components/LanguageSwitcher";
+import HomeSection from "./sections/HomeSection";
+import Header from "./sections/Header";
 
 const App = () => {
   return (
     <>
-      <LanguageSwitcher />
+      <Header />
+      <HomeSection />
       <AboutUsSection />
       <PartnersSection />
       <ServicesSection />
