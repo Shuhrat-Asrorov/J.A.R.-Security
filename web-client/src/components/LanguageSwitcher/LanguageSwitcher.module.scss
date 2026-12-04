@@ -1,13 +1,23 @@
 .languageSwitcher {
   display: flex;
-  gap: rem(12px);
   align-items: center;
 }
 
 .button {
   transition: color 0.3s;
+  padding: 0 rem(24px) 0;
+}
+
+.button:not(:last-child) {
+  border-right: rem(1px) solid rgba($white, 0.2);
 }
 
 .active {
   color: $orange;
+}
+
+@media (max-width: $screen-laptop) {
+  .button {
+    padding: 0 rem(20px) 0;
+  }
 }

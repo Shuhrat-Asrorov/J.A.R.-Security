@@ -3,15 +3,16 @@ import Button from "@/components/Button";
 import styles from "./BurgerButton.module.scss";
 
 interface IBurgerButton {
+  className?: string;
   isOpen?: boolean;
   onClick?(): void;
 }
 
-const BurgerButton = ({ isOpen, onClick }: IBurgerButton) => {
+const BurgerButton = ({ className, isOpen, onClick }: IBurgerButton) => {
   return (
     <Button
       variantType="text"
-      className={clsx(styles.burgerButton, {
+      className={clsx(styles.burgerButton, className, {
         [styles.active]: isOpen,
       })}
       onClick={onClick}

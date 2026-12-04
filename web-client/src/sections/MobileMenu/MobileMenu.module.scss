@@ -1,0 +1,157 @@
+.icon {
+  width: rem(24px);
+  height: rem(24px);
+}
+
+.mobileMenu {
+  position: fixed;
+  top: rem(80px);
+  right: 0;
+  left: 0;
+  bottom: 0;
+  z-index: -1;
+  width: 100%;
+  overflow-x: hidden;
+  background-color: $background-dark;
+  transform: translateX(100%);
+  transition:
+    transform 0.7s,
+    visibility 0.7s;
+}
+
+.open {
+  transform: translateX(0);
+}
+
+.menuContent {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 rem(32px) rem(24px);
+}
+
+.menuNavigation {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 rem(32px);
+}
+
+.navigationLink {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: rem(16px) 0;
+  border-bottom: 1px solid rgba($white, 0.2);
+  transition: color 0.2s ease;
+}
+
+.navigationLink:active {
+  color: $orange;
+}
+
+.navigationNumber {
+  padding: 0 rem(24px) 0 0;
+  margin: 0 rem(24px) 0 0;
+  border-right: 1px solid rgba($white, 0.2);
+}
+
+.navigationText {
+  flex: 1;
+}
+
+.navigationArrow {
+  width: rem(20px);
+  height: rem(20px);
+  transform: rotate(180deg);
+}
+
+.menuLanguages {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 0 0 rem(12px);
+  margin: 0 0 rem(40px) 0;
+  border-bottom: rem(1px) solid rgba($white, 0.2);
+}
+
+.languageIcon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 rem(16px) 0 0;
+  margin: 0 rem(16px) 0 0;
+  width: rem(48px);
+  border-right: 1px solid rgba($white, 0.2);
+}
+
+.languageSwitcher {
+  flex: 1;
+}
+
+.menuBottom {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  margin-top: auto;
+}
+
+.actionLink {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: auto 0 rem(32px) 0;
+  padding: rem(16px) rem(40px);
+  border-radius: rem(20px);
+  background-color: $orange;
+  box-shadow: 0 0 rem(20px) $orange;
+}
+
+.actionArrow {
+  width: rem(32px);
+  height: rem(32px);
+}
+
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: rem(16px);
+  margin: 0 0 rem(24px) 0;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: rem(16px);
+}
+
+.contactIcon {
+  width: rem(24px);
+  height: rem(24px);
+}
+
+.menuFooter {
+  display: flex;
+  align-items: center;
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: rem(16px);
+  margin: 0 rem(32px) 0 0;
+  padding: 0 rem(32px) 0 0;
+  border-right: 1px solid rgba($white, 0.2);
+}
+
+.socialIcon {
+  width: rem(36px);
+  height: rem(36px);
+}
+
+.slogan {
+  max-width: rem(140px);
+  color: $white;
+  text-transform: uppercase;
+}
