@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import clsx from "clsx";
 import styles from "./Header.module.scss";
 import { useTranslation } from "react-i18next";
+
 import Text from "@/components/Text";
 import JARLogoIcon from "@/assets/icons/logos/JARLogo";
 import NavigationLink from "@/components/NavigationLink";
@@ -32,7 +33,24 @@ const Header = () => {
   };
 
   useEffect(() => {
+    const mediaQuery = window.matchMedia("(min-width: 811px)");
+
+    const handleResize = (event: MediaQueryListEvent) => {
+      if (event.matches) {
+        setIsMenuOpen(false);
+      }
+    };
+
+    mediaQuery.addEventListener("change", handleResize);
+
+    return () => {
+      mediaQuery.removeEventListener("change", handleResize);
+    };
+  }, []);
+
+  useEffect(() => {
     if (!isMenuOpen) return;
+
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
@@ -42,7 +60,7 @@ const Header = () => {
   }, [isMenuOpen]);
 
   return (
-    <header className={clsx(styles.header, isMenuOpen ? styles.headerOpen : "")}>
+    <header className={clsx(styles.header, isMenuOpen && styles.headerOpen)}>
       <div className={styles.headerContent}>
         <NavigationLink
           link="#home"
@@ -61,7 +79,8 @@ const Header = () => {
         </nav>
 
         <div className={styles.mobile}>
-          {!isMenuOpen && <LanguageSwitcher className={clsx(styles.switcher)} />}
+          {!isMenuOpen && <LanguageSwitcher className={styles.switcher} />}
+
           <div className={styles.burgerButton}>
             <BurgerButton
               isOpen={isMenuOpen}
