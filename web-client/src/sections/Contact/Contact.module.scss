@@ -7,6 +7,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: rem(20px);
 }
 
 .contactInfo {
@@ -66,7 +67,9 @@
   align-items: center;
   gap: rem(10px);
   text-decoration: none;
+  text-wrap: nowrap;
   color: $white;
+  flex-shrink: 0;
 }
 
 .phoneIcon {
@@ -101,5 +104,24 @@
   .arrowIcon {
     width: rem(16px);
     height: rem(16px);
+  }
+}
+
+@media (max-width: rem(600px)) {
+  .contactBlock {
+    flex-direction: column;
+    gap: rem(20px);
+  }
+
+  .contactActions {
+    width: 100%;
+    flex-direction: row;
+    gap: rem(16px);
+  }
+}
+
+@media (max-width: rem($screen-mobile)) {
+  .contactActions {
+    flex-direction: column;
   }
 }

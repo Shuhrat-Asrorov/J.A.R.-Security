@@ -42,3 +42,9 @@ section[id] {
     scroll-margin: $header-laptop-height 0 0 0;
   }
 }
+
+@media (max-width: rem($screen-laptop)) {
+  .section {
+    padding: 20px 0;
+  }
+}

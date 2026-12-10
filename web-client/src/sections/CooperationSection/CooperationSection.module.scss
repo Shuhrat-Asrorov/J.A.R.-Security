@@ -19,8 +19,14 @@
   align-items: stretch;
 }
 
+.desktopSlide {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
 .cooperationCard {
-  flex: 1;
+  width: 100%;
+  height: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -29,8 +35,13 @@
 
 .cooperationLogo {
   display: block;
+  width: 100%;
   max-height: rem(40px);
   object-fit: contain;
+}
+
+.mobileSlider {
+  display: none;
 }
 
 @media (max-width: rem($screen-laptop)) {
@@ -49,5 +60,48 @@
 
   .cooperationCard {
     padding: rem(8px);
+  }
+}
+
+@media (max-width: rem($screen-tablet)) {
+  .cooperationList {
+    display: none;
+  }
+
+  .mobileSlider {
+    display: block;
+    position: relative;
+    width: 100%;
+  }
+
+  .mobileSlider :global(.swiper-slide) {
+    height: auto;
+  }
+
+  .cooperationCard {
+    min-height: rem(80px);
+  }
+
+  .cooperationLogo {
+    max-height: rem(40px);
+  }
+
+  .sliderOverlay {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 15%;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .leftOverlay {
+    left: 0;
+    background: linear-gradient(90deg, $background-dark 0%, rgba(4, 13, 22, 0) 100%);
+  }
+
+  .rightOverlay {
+    right: 0;
+    background: linear-gradient(270deg, $background-dark 0%, rgba(4, 13, 22, 0) 100%);
   }
 }

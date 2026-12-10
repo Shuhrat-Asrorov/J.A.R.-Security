@@ -86,3 +86,10 @@
     object-fit: contain;
   }
 }
+
+@media (max-width: rem($screen-laptop)) {
+  .footerInner {
+    flex-direction: column;
+    gap: rem(20px);
+  }
+}

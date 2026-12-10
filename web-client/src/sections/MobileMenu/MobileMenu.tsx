@@ -42,14 +42,6 @@ const MobileMenu = ({ className, isOpen, onClose }: IMobileMenu) => {
 
   const contactsData = [
     {
-      id: "address",
-      href: mapUrl,
-      Icon: MapPinnnedIcon,
-      text: addressText,
-      target: "_blank",
-      rel: "noopener noreferrer",
-    },
-    {
       id: "mail",
       href: `mailto:${MAIL}`,
       Icon: MailIcon,
@@ -61,14 +53,22 @@ const MobileMenu = ({ className, isOpen, onClose }: IMobileMenu) => {
       Icon: PhoneIcon,
       text: PHONE_NUMBER,
     },
+    {
+      id: "address",
+      href: mapUrl,
+      Icon: MapPinnnedIcon,
+      text: t("contact.address"),
+      target: "_blank",
+      rel: "noopener noreferrer",
+    },
   ];
 
   const socialsData = [
     {
-      id: "telegram",
-      href: TELEGRAM,
-      Icon: TelegramColorIcon,
-      label: "Telegram",
+      id: "instagram",
+      href: INSTAGRAM,
+      Icon: InstagramColorIcon,
+      label: "Instagram",
     },
     {
       id: "youtube",
@@ -77,10 +77,10 @@ const MobileMenu = ({ className, isOpen, onClose }: IMobileMenu) => {
       label: "YouTube",
     },
     {
-      id: "instagram",
-      href: INSTAGRAM,
-      Icon: InstagramColorIcon,
-      label: "Instagram",
+      id: "telegram",
+      href: TELEGRAM,
+      Icon: TelegramColorIcon,
+      label: "Telegram",
     },
   ];
 
@@ -125,7 +125,7 @@ const MobileMenu = ({ className, isOpen, onClose }: IMobileMenu) => {
 
         <div className={styles.menuBottom}>
           <a href="#contact" className={styles.actionLink} onClick={handleNavigation}>
-            <Text size="p-36" weight="bold">
+            <Text size="p-24" weight="bold">
               {t("mobileMenu.leaveRequest")}
             </Text>
             <ArrowIcon className={styles.actionArrow} />
