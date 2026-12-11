@@ -122,5 +122,9 @@
     "close": "Close",
     "previous": "Previous",
     "next": "Next"
+  },
+  "mobileMenu": {
+    "leaveRequest": "Leave a request",
+    "slogan": "Your security is our priority"
   }
 }

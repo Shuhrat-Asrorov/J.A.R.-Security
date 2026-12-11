@@ -82,3 +82,30 @@
     line-height: 1.4;
   }
 }
+
+@media (max-width: rem($screen-mobile)) {
+  .p-36 {
+    font-size: rem(24px);
+    line-height: 1.2;
+  }
+
+  .p-24 {
+    font-size: rem(20px);
+    line-height: 1.2;
+  }
+
+  .p-20 {
+    font-size: rem(16px);
+    line-height: 1.2;
+  }
+
+  .p-16 {
+    font-size: rem(14px);
+    line-height: 1.5;
+  }
+
+  .p-14 {
+    font-size: rem(12px);
+    line-height: 1.4;
+  }
+}

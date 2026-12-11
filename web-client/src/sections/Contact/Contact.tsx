@@ -17,7 +17,7 @@ const Contact = () => {
   const mailLink = `mailto:${MAIL}`;
 
   return (
-    <section className={clsx(styles.contactSection)}>
+    <section className={clsx(styles.contactSection)} id="contact">
       <div className="container">
         <div className={styles.contactBlock}>
           <div className={styles.contactInfo}>

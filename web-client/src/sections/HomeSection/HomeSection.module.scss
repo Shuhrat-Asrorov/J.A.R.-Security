@@ -33,6 +33,7 @@
   display: flex;
   align-items: center;
   gap: rem(24px);
+  margin: rem(20px) 0;
 }
 
 .homeBtn {
@@ -57,7 +58,7 @@
   justify-content: center;
   align-items: center;
   gap: rem(12px);
-  padding: rem(12px) rem(24px);
+  padding: rem(12px) rem(24px) 0;
   border-right: rem(2px) rgba(255, 255, 255, 0.5) solid;
 }
 
@@ -89,8 +90,9 @@
   }
 
   .advantagesItem {
+    flex: content;
     gap: rem(8px);
-    padding: 0 rem(24px);
+    padding: 0 rem(12px);
   }
 
   .advantagesIcon {
@@ -100,5 +102,47 @@
 
   .advantagesText {
     max-width: 150px;
+  }
+}
+
+@media (max-width: rem($screen-tablet)) {
+  .advantagesIcon {
+    display: none;
+  }
+}
+
+@media (max-width: rem($screen-mobile)) {
+  .homeButtons {
+    display: block;
+  }
+
+  .homeBtn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: rem(8px);
+    margin: rem(16px) 0;
+    padding: rem(16px) rem(20px);
+  }
+
+  .homeAdvantages {
+    display: none;
+  }
+
+  .advantagesItem {
+    flex: 1;
+    text-align: center;
+  }
+
+  .advantagesItem:nth-child(3) {
+    border-right: none;
+  }
+
+  .advantagesItem:last-child {
+    display: none;
+  }
+
+  .advantagesIcon {
+    display: none;
   }
 }

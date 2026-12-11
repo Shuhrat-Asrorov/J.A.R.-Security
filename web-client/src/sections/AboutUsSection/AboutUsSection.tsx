@@ -27,7 +27,7 @@ const AboutUsSection = () => {
   ];
 
   return (
-    <section className={clsx(styles.aboutSection, "section")}>
+    <section className={clsx(styles.aboutSection, "section")} id="about">
       <span className={clsx("background")} />
 
       <div className={clsx("container")}>

@@ -63,7 +63,7 @@
     "title": "Что мы предлагаем?",
     "items": {
       "videoSurveillance": {
-        "title": "Камеры видеонаблюдения",
+        "title": "Камеры видеоконтроля",
         "description": "Внутренние и уличные камеры 4K и Full HD."
       },
       "fireDetection": {
@@ -122,5 +122,9 @@
     "close": "Закрыть",
     "previous": "Предыдущий",
     "next": "Следующий"
+  },
+  "mobileMenu": {
+    "leaveRequest": "Оставить заявку",
+    "slogan": "Ваша безопасность наш приоритет"
   }
 }

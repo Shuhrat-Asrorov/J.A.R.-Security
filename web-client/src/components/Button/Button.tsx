@@ -8,6 +8,9 @@ interface IButton {
   className?: string;
   children?: ReactNode;
   onClick?(): void;
+  ariaLabel?: string;
+  ariaExpanded?: boolean;
+  ariaControls?: string;
 }
 
 const Button = ({
@@ -16,6 +19,9 @@ const Button = ({
   className,
   children,
   onClick,
+  ariaLabel,
+  ariaExpanded,
+  ariaControls,
 }: IButton) => {
   return (
     <>
@@ -23,6 +29,9 @@ const Button = ({
         type={type}
         className={clsx(styles.button, styles[variantType], className)}
         onClick={onClick}
+        aria-label={ariaLabel}
+        aria-expanded={ariaExpanded}
+        aria-controls={ariaControls}
       >
         {children}
       </button>

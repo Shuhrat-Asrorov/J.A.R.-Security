@@ -122,5 +122,9 @@
     "close": "Yopish",
     "previous": "Oldingi",
     "next": "Keyingi"
+  },
+  "mobileMenu": {
+    "leaveRequest": "Ariza qoldirish",
+    "slogan": "Sizning xavfsizligingiz bizning ustuvor vazifamiz"
   }
 }

@@ -1,7 +1,9 @@
 import clsx from "clsx";
 import styles from "./Footer.module.scss";
 import { useTranslation } from "react-i18next";
+
 import Text from "@/components/Text";
+
 import MailIcon from "@/assets/icons/MailIcon";
 import PhoneIcon from "@/assets/icons/PhoneIcon";
 import MapPinnnedIcon from "@/assets/icons/MapPinnedIcon";
@@ -15,8 +17,7 @@ import { INSTAGRAM, MAIL, PHONE_NUMBER, TELEGRAM, ADDRESS, YOUTUBE } from "@/con
 const Footer = () => {
   const { t } = useTranslation();
 
-  const addressText = ADDRESS || t("contact.address");
-  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(addressText)}`;
+  const mapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ADDRESS)}`;
 
   const contactsData = [
     {
@@ -35,7 +36,7 @@ const Footer = () => {
       id: "address",
       href: mapUrl,
       Icon: MapPinnnedIcon,
-      text: addressText,
+      text: t("contact.address"),
       target: "_blank",
       rel: "noopener noreferrer",
     },

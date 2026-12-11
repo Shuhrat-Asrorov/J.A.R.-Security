@@ -3,6 +3,10 @@ body {
   color: $white;
 }
 
+section[id] {
+  scroll-margin: $header-desktop-height 0 0 0;
+}
+
 .container {
   position: relative;
   width: 100%;
@@ -32,5 +36,15 @@ body {
   }
   .section {
     padding: rem(20px) 0;
+  }
+
+  section[id] {
+    scroll-margin: $header-laptop-height 0 0 0;
+  }
+}
+
+@media (max-width: rem($screen-laptop)) {
+  .section {
+    padding: 20px 0;
   }
 }

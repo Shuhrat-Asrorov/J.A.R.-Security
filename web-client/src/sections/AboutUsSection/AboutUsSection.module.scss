@@ -62,7 +62,61 @@
     margin: 0 0 rem(16px) 0;
   }
 
+  .aboutAdvantages {
+    gap: rem(16px);
+  }
+
   .aboutAdvantagesItem {
     gap: rem(8px);
+  }
+}
+
+@media (max-width: rem($screen-tablet)) {
+  .about {
+    flex-direction: column-reverse;
+    gap: rem(0px);
+  }
+
+  .aboutImg {
+    flex: 0 1;
+  }
+
+  .aboutContent {
+    flex: auto;
+    margin: 0 0 rem(32px);
+  }
+
+  .aboutAdvantages {
+    justify-content: space-between;
+    align-items: center;
+    gap: rem(16px);
+  }
+
+  .aboutAdvantagesItem {
+    justify-content: center;
+    align-items: center;
+    gap: rem(8px);
+  }
+}
+
+@media (max-width: rem($screen-mobile)) {
+  .aboutImg {
+    flex: 0 1;
+  }
+
+  .aboutContent {
+    flex: auto;
+    margin: 0 0 rem(32px);
+  }
+
+  .aboutAdvantages {
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: rem(8px);
+  }
+
+  .aboutAdvantagesItem {
+    gap: rem(4px);
   }
 }
